@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ohio Permit Test — Mock Exam</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" data-go="home">
+      <span class="brand-mark">OH</span>
+      <div>
+        <div class="brand-title">Ohio Permit Mock Exam</div>
+        <div class="brand-sub">Practice for the BMV knowledge test (TIPIC)</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <button data-go="home" class="nav-btn">Home</button>
+      <button data-go="study" class="nav-btn">Study</button>
+      <button data-go="history" class="nav-btn">My Results</button>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="foot">
+    Unofficial practice tool built from the <em>Ohio Driver Manual</em> (BMV HSY 7607 10/25). Not affiliated with the Ohio BMV.
+    Always study the current manual at bmv.ohio.gov.
+  </footer>
+
+  <input type="file" id="importFile" accept="application/json" hidden />
+  <script src="questions.js"></script>
+  <script src="study.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
